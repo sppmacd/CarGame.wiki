@@ -14,7 +14,7 @@ In Beta 0.2 another dependence will be CarGameUI (included). It also has SFML as
 1. Download dependency archive from "Releases" (file cargame-deps-<version>.zip)
 1. Create new project in your IDE. 
 1. Configure SFML - [https://www.sfml-dev.org/tutorials/2.5/#getting-started]()
-1. Add hmUtil library directories (headers in deps/hmUtil/include, binaries in deps/hmUtil/lib). You can [compile hmUtil from source](Compiling_hmUtil_from_source) (also included), the libraries are compiled with:
+1. Add hmUtil library directories (headers in deps/hmUtil/include, binaries in deps/hmUtil/lib). You can [compile hmUtil from source](Compiling-hmUtil-from-source) (also included), the libraries are compiled with:
     * GCC x86_64-7.2.0-release-win32-seh-rt_v5-rev0 (MINGW64) - 64 bit
     * GCC i686-8.1.0-win32-dwarf-rt_v6-rev0 (MINGW32) - 32 bit
 (like official compilation of CG)
