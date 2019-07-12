@@ -1,4 +1,3 @@
-# Compiling CarGame from source
 If your binary is not working on your system, you can compile it yourself.
 
 The language is C++. Your compiler must be compatible with C++11 to compile game.
