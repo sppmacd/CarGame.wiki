@@ -1,5 +1,3 @@
-# Compiling hmUtil from source
-
 hmUtil requires C++ library to work.
 
 ## hmUtil Dependencies
